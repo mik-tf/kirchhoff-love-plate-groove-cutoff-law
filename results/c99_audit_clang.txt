@@ -1,0 +1,5 @@
+compiler: Ubuntu clang version 18.1.3 (1ubuntu1)
+flags: -std=c99 -Wall -Wextra -Werror -ffp-contract=off -frounding-math -fno-fast-math -mno-fma -mno-80387 -fno-builtin
+FMA=0 (O0=0, O2=0)
+hwsqrt=0 (sqrtsd=0), x87_fp_ops=0, external_libm=none
+-O0 == -O2 byte-identical SHA-256: 9a3d291e126c8e67be67d98994bd8e32df46c024532f2d0a1b5c385a7ab8c1d1

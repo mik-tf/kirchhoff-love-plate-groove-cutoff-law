@@ -1,0 +1,28 @@
+=== Kirchhoff-Love Plate Groove C99 Certificate (p=0, alpha=1/100) ===
+  [CONTROL-LOWER-198.9] Lower P(S) coefficients:
+    S^0: 3/500
+    S^1: 583/125000
+    S^2: -233709/25000000
+    S^3: 56871/200000000
+    S^4: -741299/250000000000
+    S^5: 63/6250000000
+    Analytic lower bound on [0,1]: 328168701/250000000000 (slab binary64 min_lo = 0x1.a294a5b3daa4c0000p-10 > 0)
+  [CONTROL-SHIFT-198.95] Lower P(S) coefficients:
+    S^0: 1/200
+    S^1: 1173/250000
+    S^2: -467419/50000000
+    S^3: 568701/2000000000
+    S^4: -1482589/500000000000
+    S^5: 63/6250000000
+    Analytic lower bound on [0,1]: 170327411/500000000000 (slab binary64 min_lo = 0x1.478a60ab98c000000p-11 > 0)
+  [CONTROL-UPPER-199.3] Upper moment integral exact: -353288027/2707031250 (interval [-0x1.0b478b61fdea20000p-3, -0x1.0b478b61fde670000p-3])
+Certified bracket (via shifted nonnegativity at 3979/20 = 198.95): 1989/10 < 3979/20 <= k_1^2(1/100, 0) < 1993/10
+
+=== Paired Control and Sabotage Selftest ===
+  [PASS] unsabotaged control accepted (rc=0)
+  [PASS] sabotage mutant 1 (z_lo=199.5) rejected (rc=1)
+  [PASS] sabotage mutant 2 (z_hi=198.5) rejected (rc=1)
+  [PASS] sabotage mutant 3 (corrupt_c0) rejected (rc=1)
+  [PASS] sabotage mutant 4 (p=0.7 at z_lo=198.9) rejected (rc=1)
+  [PASS] sabotage mutant 5 (bad MXCSR) rejected (rc=1)
+ALL CONTROL AND SABOTAGE CHECKS PASSED (1 control passed, 5/5 mutants rejected).

@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Universal even trapping, two-term odd-mode cutoff law with Poisson dependence, and certified shallow-groove bracket for the fourth-order Kirchhoff-Love elastic plate waveguide"
+type: article
+authors:
+  - family-names: Perreault
+    given-names: Michaël
+    orcid: "https://orcid.org/0009-0003-0017-7658"
+    affiliation: Independent researcher
+date-released: 2026-12-30
+version: "1.0"
+repository-code: "https://github.com/mik-tf/kirchhoff-love-plate-groove-cutoff-law"
+license: CC-BY-4.0
+keywords:
+  - Kirchhoff-Love plate
+  - elastic waveguide
+  - trapped modes
+  - Poisson ratio
+  - spectral cutoff
+  - interval arithmetic
+  - Lean 4

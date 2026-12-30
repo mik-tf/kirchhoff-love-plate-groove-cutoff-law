@@ -1,0 +1,46 @@
+=== 1. Symbolic Verification (SymPy) ===
+  Cleared residual divisible by S: PASS (P degree in S = 7)
+  General-p exact O(a^2 S^2) cancellation at d=(24-18p)/20, z=2/a-(4+12p)/5: PASS
+  Leading a^2 S^2 coefficient at (a=0, S=0): 162*p**2/25 - 72*p/25 + 1208/25
+  Shifted residual O(a^2 S) coefficient at S=0: 2*K (PASS)
+  (2c-h)D - c^2 = -2*a*S + a^2*S^2*(8 - 10*a*S + 3*a^2*S^2): PASS
+  Shifted strict lower endpoint at z=198.95 verified uniformly >= 75168701/250000000000 on [0,1] (0 roots below floor): PASS
+  D''/h = 6(h')^2 + 3 h h'' identity verified: PASS
+  General-p upper test z*Q_inf at z = 2/a-(4+12p)/5+K*a: 0*a^(-1) + 0*a^0 + a*(-4*K/3 + 416*p/175 + 32/175) + O(a^2) (PASS)
+
+=== 2. Exact Rational & 50-Digit mpmath Verification ===
+  Lower polynomial coefficients verified (deg 5); analytic min >= 328168701/250000000000 = 0.001312674804
+  Upper moment integral verified: -353288027/2707031250 = -0.130507553986 < 0
+  50-digit mpmath grid min on [0,1]: 0.001597039884 (at S=1: 0.001597039884)
+
+=== 3. Pure-NumPy FD Spectral Verification (NO scipy) ===
+  3a. Even trapped mode & dispersion bracket lambda_0 / z^2 -> (1-alpha)^2:
+    alpha=0.10, p=0.0: lam0/z^2(z=0.5)=0.987276, lam0/z^2(z=200)=0.844489 -> 0.810000
+    alpha=0.10, p=0.7: lam0/z^2(z=0.5)=0.990140, lam0/z^2(z=200)=0.845794 -> 0.810000
+    alpha=0.10, p=1.3: lam0/z^2(z=0.5)=0.991175, lam0/z^2(z=200)=0.846907 -> 0.810000
+    alpha=0.30, p=0.0: lam0/z^2(z=0.5)=0.881375, lam0/z^2(z=200)=0.533212 -> 0.490000
+    alpha=0.30, p=0.7: lam0/z^2(z=0.5)=0.948144, lam0/z^2(z=200)=0.537127 -> 0.490000
+    alpha=0.30, p=1.3: lam0/z^2(z=0.5)=0.965266, lam0/z^2(z=200)=0.540478 -> 0.490000
+    alpha=0.50, p=0.0: lam0/z^2(z=0.5)=0.639598, lam0/z^2(z=200)=0.284280 -> 0.250000
+    alpha=0.50, p=0.7: lam0/z^2(z=0.5)=0.891312, lam0/z^2(z=200)=0.289566 -> 0.250000
+    alpha=0.50, p=1.3: lam0/z^2(z=0.5)=0.944744, lam0/z^2(z=200)=0.294097 -> 0.250000
+
+  3b. Odd-mode cutoff law k_1^2(alpha, p) vs 2/alpha - (4 + 12*p)/5 (L=30, N=600):
+    p=0.0, alpha=0.10: z_num=  19.11406, 2-term=  19.20000, diff/alpha=-0.8594
+    p=0.0, alpha=0.05: z_num=  39.15132, 2-term=  39.20000, diff/alpha=-0.9736
+    p=0.0, alpha=0.02: z_num=  99.16616, 2-term=  99.20000, diff/alpha=-1.6918
+    p=0.0, alpha=0.01: z_num= 199.15789, 2-term= 199.20000, diff/alpha=-4.2106
+    p=0.7, alpha=0.10: z_num=  17.63609, 2-term=  17.52000, diff/alpha=+1.1609
+    p=0.7, alpha=0.05: z_num=  37.57243, 2-term=  37.52000, diff/alpha=+1.0486
+    p=0.7, alpha=0.02: z_num=  97.52686, 2-term=  97.52000, diff/alpha=+0.3429
+    p=0.7, alpha=0.01: z_num= 197.49846, 2-term= 197.52000, diff/alpha=-2.1542
+    p=1.3, alpha=0.10: z_num=  16.32827, 2-term=  16.08000, diff/alpha=+2.4827
+    p=1.3, alpha=0.05: z_num=  36.19801, 2-term=  36.08000, diff/alpha=+2.3603
+    p=1.3, alpha=0.02: z_num=  96.11316, 2-term=  96.08000, diff/alpha=+1.6580
+    p=1.3, alpha=0.01: z_num= 196.07177, 2-term= 196.08000, diff/alpha=-0.8229
+
+  3c. Separate mesh/domain refinement (p=0, alpha=0.01): mesh(L=30,N=1200)=199.18313, domain(L=45,N=900)=199.15789
+
+Saved verified data to results/verified_data.json
+Manuscript Table 1 and Table 2 full rows match verified_data.json: PASS
+ALL PYTHON VERIFICATION CHECKS PASSED.

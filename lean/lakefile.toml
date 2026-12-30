@@ -1,0 +1,5 @@
+name = "PlateGroove"
+defaultTargets = ["PlateGroove"]
+
+[[lean_lib]]
+name = "PlateGroove"

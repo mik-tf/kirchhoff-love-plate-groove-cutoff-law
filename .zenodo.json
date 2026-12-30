@@ -1,0 +1,32 @@
+{
+  "title": "Universal even trapping, two-term odd-mode cutoff law with Poisson dependence, and certified shallow-groove bracket for the fourth-order Kirchhoff-Love elastic plate waveguide",
+  "version": "1.0",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/mik-tf/kirchhoff-love-plate-groove-cutoff-law",
+      "relation": "isSupplementedBy",
+      "scheme": "url"
+    }
+  ],
+  "description": "<p>For the infinite isotropic Kirchhoff-Love elastic plate waveguide with smooth groove thickness h(x) = 1 - alpha sech^2(x) (0 &lt; alpha &lt; 1), flexural rigidity D = h^3, longitudinal wavenumber k &gt; 0 (z = k^2), and material parameter p = 1 - nu (-1 &lt; nu &lt; 1/2, with p = 0 for the scalar squared pencil), we establish three main results. First, at least one even trapped flexural mode exists below the essential spectrum bottom lambda_ess = z^2 for every alpha in (0, 1), real p, and k &gt; 0, satisfying the dispersion bracket (1 - alpha)^2 - |p - 1| sup |D''/h| / z &lt;= lambda_0/z^2 &lt;= lambda_{0,even}/z^2 &lt; 1 with limit (1 - alpha)^2 as z -&gt; infinity. Second, in the odd sector (w(0) = 0), a subedge trapped mode exists if and only if z &gt; k_1^2(alpha, p) &gt; 0, obeying the sharp two-term shallow-groove asymptotic law k_1^2(alpha, p) = 2/alpha - (4 + 12p)/5 + O(alpha) as alpha -&gt; 0+, proved by ground-state completion of squares and a tapered tanh upper test. Third, for the scalar model at p = 0 and alpha = 1/100, cleared polynomial positivity, affine shift to z = 198.95, and exact rational moment integration establish 198.9 &lt; k_1^2(1/100, 0) &lt; 199.3, verified in Lean 4 and zero-libm C99 interval arithmetic.</p>",
+  "creators": [
+    {
+      "name": "Perreault, Michaël",
+      "orcid": "https://orcid.org/0009-0003-0017-7658",
+      "affiliation": "Independent researcher"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "keywords": [
+    "Kirchhoff-Love plate",
+    "elastic waveguide",
+    "trapped modes",
+    "Poisson ratio",
+    "spectral cutoff",
+    "interval arithmetic",
+    "Lean 4"
+  ],
+  "language": "eng"
+}

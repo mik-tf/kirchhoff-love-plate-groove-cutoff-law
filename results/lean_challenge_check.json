@@ -1,0 +1,50 @@
+{
+  "ok": true,
+  "challenge": "lean/Challenge.lean",
+  "sha256": "4d7742522268811bf618d1bd51ccc7655a403d38a74b4f1ea6dc09a92dd077b8",
+  "lines": 77,
+  "theorems": [
+    "PlateGroove.cleared_residual_identity",
+    "PlateGroove.lower_poly_eq",
+    "PlateGroove.lower_poly_pos",
+    "PlateGroove.upper_integrand_eq",
+    "PlateGroove.upper_moment_neg",
+    "PlateGroove.h_sub_D_pos"
+  ],
+  "modules": [
+    "PlateGroove"
+  ],
+  "axioms": {
+    "PlateGroove.cleared_residual_identity": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PlateGroove.lower_poly_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PlateGroove.lower_poly_pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PlateGroove.upper_integrand_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PlateGroove.upper_moment_neg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PlateGroove.h_sub_D_pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "errors": []
+}
