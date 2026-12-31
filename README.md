@@ -2,9 +2,11 @@
 
 Michaël Perreault (ORCID 0009-0003-0017-7658), Independent researcher
 
-Version 1.0, 2026-12-30.
+Version 1.0.1, 2026-12-31.
 
-(DOI to be added)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25822610.svg)](https://doi.org/10.5281/zenodo.25822610)
+
+(DOI: [10.5281/zenodo.25822610](https://doi.org/10.5281/zenodo.25822610))
 
 Spectral analysis and formal rational certification of trapped flexural waveguide modes in an infinite isotropic Kirchhoff-Love elastic plate with smooth groove thickness $h(x) = 1 - \alpha \mathrm{sech}^2 x$ ($\alpha \in (0, 1)$), flexural rigidity $D(x) = h(x)^3$, longitudinal wavenumber $k > 0$ along the groove ($z = k^2$), and material parameter $p = 1 - \nu$ ($-1 < \nu < 1/2$, with $p = 0$ denoting the scalar squared pencil).
 

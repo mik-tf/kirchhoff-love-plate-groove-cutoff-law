@@ -2,7 +2,7 @@
 title: "How a Shallow Groove Traps Bending Waves in an Elastic Plate"
 author: "Michaël Perreault"
 description: "A plain-language companion to universal even flexural trapping, the Poisson-dependent two-term odd cutoff law, and the certified rational scalar bracket for a grooved Kirchhoff-Love elastic plate waveguide."
-date: "2026-12-30"
+date: "2026-12-31"
 format: "article"
 toc: false
 mainfont: "Latin Modern Roman"
@@ -31,7 +31,7 @@ Michaël Perreault, ORCID 0009-0003-0017-7658, Independent researcher.
 
 **MSC 2020.** 35P15, 35P20, 74K20, 74J05.
 
-*Version 1.0, 2026-12-30. Preprint. CC BY 4.0.*
+*Version 1.0.1, 2026-12-31. DOI: [10.5281/zenodo.25822610](https://doi.org/10.5281/zenodo.25822610). Preprint. CC BY 4.0.*
 
 # Even versus odd waves along a plate groove {#sec.intro}
 

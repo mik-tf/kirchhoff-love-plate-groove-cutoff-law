@@ -2,7 +2,7 @@
 title: "Universal even trapping, two-term odd-mode cutoff law with Poisson dependence, and certified shallow-groove bracket for the fourth-order Kirchhoff-Love elastic plate waveguide"
 author: "Michaël Perreault"
 description: "Universal even flexural trapping, exact odd-mode birth threshold with Poisson-dependent two-term shallow-groove cutoff law 2/alpha - (4 + 12p)/5 + O(alpha), and certified rational scalar bracket at alpha = 1/100 for a grooved Kirchhoff-Love elastic plate waveguide."
-date: "2026-12-30"
+date: "2026-12-31"
 format: "article"
 toc: false
 mainfont: "Latin Modern Roman"
@@ -34,7 +34,7 @@ Michaël Perreault, ORCID 0009-0003-0017-7658, Independent researcher.
 
 **MSC 2020.** 35P15, 35P20, 74K20, 74J05.
 
-*Version 1.0, 2026-12-30. Preprint. CC BY 4.0.*
+*Version 1.0.1, 2026-12-31. DOI: [10.5281/zenodo.25822610](https://doi.org/10.5281/zenodo.25822610). Preprint. CC BY 4.0.*
 
 # Introduction {#sec.intro}
 
@@ -359,7 +359,7 @@ Two scope boundaries apply to these results. First, Theorems 1.1 and 1.2 govern 
 
 # Code and data {#sec.code}
 
-The code and data are archived at https://github.com/mik-tf/kirchhoff-love-plate-groove-cutoff-law; the archived DOI is added in version 1.0.1.
+The code and data are archived at https://github.com/mik-tf/kirchhoff-love-plate-groove-cutoff-law (DOI: 10.5281/zenodo.25822610).
 
 Verification rests on a standalone Lean 4 formalization (`lean/`), a zero-`libm` C99 interval certifier (`code/plate_groove_cert.c`), and a pure-Python verification suite (`code/verify_plate_groove.py`, SymPy/`Fraction`/`mpmath`/NumPy, no SciPy).
 
